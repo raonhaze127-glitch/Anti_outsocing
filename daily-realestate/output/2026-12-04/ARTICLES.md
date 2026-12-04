@@ -3,213 +3,213 @@
 > 수집 범위: 최근 24시간 / 최대 30건
 > 카드뉴스로 만들 기사 번호를 확인한 뒤 `selection.txt`에 쉼표로 구분해 입력하세요. 예: `1,3,7`
 
-## 1. [아유경제_부동산] LH, 2027년 투자 64조8000억 원 역대 최대… 서울시 예산 1.3배
-- 분류/지역: 주택공급 / 서울
-- 출처: www.areyou.co.kr
-- 발행: 2026-12-03 14:16 KST
-- 출처 사이트: http://www.areyou.co.kr
-- 링크: https://news.google.com/rss/articles/CBMiakFVX3lxTE1ESzRpWFJlQjJZQTVrNE5qMzh3RGtlM0wzUzA4UWRwZEVWMGs4N3NVdGQ5d1pUdzBqQ203OXEydDJDck15Z18xYWpkRUhIX1lBNEdCTHp3M1puTWFiV0hBb2NVakNScWp5R1E?oc=5
+## 1. LH, 의정부법조타운 첫 공공분양 898호 공급…모집공고
+- 분류/지역: 청약·분양 / 전국
+- 출처: 뉴시스
+- 발행: 2026-12-04 13:29 KST
+- 출처 사이트: https://www.newsis.com
+- 링크: https://news.google.com/rss/articles/CBMiYEFVX3lxTE9NTkVFeHE1TnowTnhCanNBZUNjQnZXYTJRWU0zcEtaNEhkZEQxVE9ySTBBRGIxMTJaMGVzMnNJVUN6NDBkb0QxLWRpN0Z4RW51SFlfXzRYV1gzX29CU2xzV9IBeEFVX3lxTE91TUhrOHVsQnpWV0RmQzg3TEsxa0dIcUpQeW9UeDRGbEhXVVZ1UDhXX19oYnV6QlB3QllNaTJ1SDdEMVU3UXZDMUh2RlBHRmNlMVo5S1E5b0YxN2hlYmZXQ1htU2hLMnA4YklvTlhuU0FxWjBZRC1lMg?oc=5
 
-## 2. LH 세종특별본부, ‘해들마을 5단지’ 분양상가 잔여 4호 공급
-- 분류/지역: 청약·분양 / 세종
-- 출처: 충청뉴스
-- 발행: 2026-12-03 10:24 KST
-- 출처 사이트: https://www.ccnnews.co.kr
-- 링크: https://news.google.com/rss/articles/CBMibEFVX3lxTE9COHJta0NIUVcxTjRpUzg2TmVBVEl6LW54NlVjNm82RHY4LTRRNnVyZlo5STNHVVBpb3lRS2pqaFIxZ1BLQnYxSlhBWXhmTldqVTRFWU80aTNqaktMQTNQNGdja1d3ODFndnVFVA?oc=5
-
-## 3. LH 세종특별본부, 해들마을 5단지 분양상가 4호 공급
+## 2. (추천명단)(#의정부)’의정부법조타운 S3블록’ 서울시 장애인 특별공급 기관추천 명단
 - 분류/지역: 청약·분양 / 서울
-- 출처: 서울뉴스통신
-- 발행: 2026-12-03 09:42 KST
-- 출처 사이트: http://www.snakorea.com
-- 링크: https://news.google.com/rss/articles/CBMia0FVX3lxTE90eWc3Qlplenp6TWk2R3gtb2d0b04xM2xpbkgxM3pWUkRQcnVod0NkTG5kVmtMRTdZaWdtc0U4aXdyaE0tQ1pxTEdRa3I5SjlXc1ZudkJnaHVNUnMzclpDak5UMHBSRTREM0tR?oc=5
+- 출처: 분야별정보
+- 발행: 2026-12-04 14:55 KST
+- 출처 사이트: https://news.seoul.go.kr
+- 링크: https://news.google.com/rss/articles/CBMiXEFVX3lxTFBEYzRQNVNzUThyaVVOVV85WGJLc09rdk5oNDJQSDdudWhKTTZsd2QtLWZHckhTQXBpaUphMjhBbkJFZ09YZ0xCUnNpc3N6M0lCaFZCRlRoUTBtaTk3?oc=5
 
-## 4. 공공기관 이전부지 LH 통합매입 추진…수도권 과밀 완화·공공주택 공급 확대
+## 3. [부동산 나들이] LH '소방마이스터고 취업지원'·대우건설 'AI 건설 기술 확대'·IPARK현산 '사유의 정원'·BS한양 '세종스마트시티 엘 수자인 분양'
+- 분류/지역: 청약·분양 / 세종
+- 출처: 뉴스웍스
+- 발행: 2026-12-04 11:55 KST
+- 출처 사이트: https://www.newsworks.co.kr
+- 링크: https://news.google.com/rss/articles/CBMib0FVX3lxTFB4R3NwemJMeVc2a1NfOWpfNlhla3czWXowbWZBem12bkd0SE9UVFRrX2hfdHhHTUlBZ1d0cVdNTUFlSHdacFVvMTlqM1dFdFFwa2NBQU0yaGVzTUhia1NzRURjOTBrbWYyYnpFNWoxc9IBc0FVX3lxTE10MVRmLUJKdG5qckNnVElTTU9OUC1CZHYxb0wtVk1rSUtsWWdwbGdPVGpfMzlBZXhRcFRFSFlmLS0tOXVBSFVIeU43NzFuQUdlT0tOUUk3M1p3U2tMTVhPS3VvMVNXdEJncmZyT19oa2YxVTQ?oc=5
+
+## 4. LH, 건설현장 연계해 소방 전문인력 양성
 - 분류/지역: 주택공급 / 전국
-- 출처: 에너지데일리
-- 발행: 2026-12-03 17:46 KST
-- 출처 사이트: https://www.energydaily.co.kr
-- 링크: https://news.google.com/rss/articles/CBMickFVX3lxTFBSYncwbEphTGVQd1dwUWxQMGlkYVdEZDVlUW1iVGg0Z1I4RHVYY21xYzVPQWhTeXVlY1JvY19TTHpVTGdyQ1hCRUt6OEdNUW5zdW11SGw3a0hSWnlJblVrQjdGODNoUV90S0ptWkduVGZVdw?oc=5
+- 출처: 핀포인트뉴스
+- 발행: 2026-12-04 15:39 KST
+- 출처 사이트: https://www.pinpointnews.co.kr
+- 링크: https://news.google.com/rss/articles/CBMic0FVX3lxTE1EalNmMTNReldXdm01MG1nSTVrbXZ0RmpFYzVxZ1BsQWY3RWNkdHlUX1M2MVEyZlB0MXE5X2xuaXRSM2ZTMXpwUGRaTWpjTjBVMEVabzBqWDZJMjhaTjMwOXNyRUZjQzFiaW1WLWhHa2xXNFnSAXdBVV95cUxPelJ1ei1CZnA4cWZTLWl1czBrckl0bElmVjdDemY3Q3JPekVFbk1iSlo0SXFBTVBHYm9CYmRNcEVxWTlKQkpyN0ZXV29FQVUwbS1XNzcwLUJseDlOWVpVUTNIVzdic0dZc2FGc3VPcWNvVHNDbHdkaw?oc=5
 
-## 5. ‘79일만에 관리처분인가’ 여의도 대교, 서울시 ‘모범조합’ 선정
+## 5. 황운하 의원, 서초동 법조타운 공공주택 공급 방안 논의…청년주택 9천757호 구상
+- 분류/지역: 주택공급 / 전국
+- 출처: 뉴스홈(newshome)
+- 발행: 2026-12-04 16:54 KST
+- 출처 사이트: https://www.news-home.co.kr
+- 링크: https://news.google.com/rss/articles/CBMibkFVX3lxTE5Xblh1em1Fc3FwNWdXUi1LVVZEbUdDTTNybXlfTU0xLS1MbExLMkpCOV96bVRnWVVfVkdfLXl2Wmp5RjVVcFhoM1pXRTdvRVVfczQzcTBpc21xaDBzVUlSS3daV1AzQXM0QnlIdDB3?oc=5
+
+## 6. 공급 줄고 수요 늘고···경기도 전월세 시장 수급 불균형 심화
 - 분류/지역: 주택공급 / 서울
-- 출처: 디벨로퍼뉴스
-- 발행: 2026-12-03 11:48 KST
-- 출처 사이트: https://www.dpnews.co.kr
-- 링크: https://news.google.com/rss/articles/CBMiaEFVX3lxTFB5STVsY3dMQi1nMmRHSTZsR2NOSnpnbncxNkt6RDB4ZWY0a2dWd2JlRFd6RE1vT0lFeGJkWHBtWVV0RzktUFA1dlJEcW9UYVUwR0ZnUUtnbVdWX200UzdyQTVwRmNyaC1W?oc=5
+- 출처: 서울파이낸스
+- 발행: 2026-12-04 14:38 KST
+- 출처 사이트: https://www.seoulfn.com
+- 링크: https://news.google.com/rss/articles/CBMiakFVX3lxTE1BZXV3bGhJc1plbm9NRmdURjUzWnF1NGZQTVhKbmFxU0tNS2wtdlpXTzVzeVNPSUpwZHN6cldLMkxNWVVUQjFfYjFZbkhXSTRpdEk4dnhhWWQ1MDA3SGllOWFTTUlPR3FLRXc?oc=5
 
-## 6. LH세종본부, 해들마을 5단지 상가 4호 공급
-- 분류/지역: 주택공급 / 대전
-- 출처: 대전일보
-- 발행: 2026-12-03 11:11 KST
-- 출처 사이트: https://www.daejonilbo.com
-- 링크: https://news.google.com/rss/articles/CBMib0FVX3lxTE50UG9ZbHZLRHNMVk10NnY3VWhnSVVXc2d5VTM2a2JzVzh3SDhzRHNlY0ZsUE9ZS3VqNThJVDVYNzJ6TkRYRW1yd3RoUWhtNWg1YjdEbVJSQVRrbXlZcFVhbFhLQ1ZFUkFTOFlEd2tIb9IBc0FVX3lxTE5Od25uQUd0YWhuY1p3SHVRTGJjTG5jQ19EVzdNZHAzajl2ZGZTMzlJQUV6bUtDTW1oZ2FIeEc5czd1Mk9uaWN4bGJWd09WRXVmMG1qZlAxTTBMOGJ3UUJ2eVZIN25sVjNBZmdtblc4RXdFRkk?oc=5
+## 7. 세종 분양 물량 급감…공급 공백 속 새 아파트 희소성 커져
+- 분류/지역: 청약·분양 / 세종
+- 출처: 스페셜타임스
+- 발행: 2026-12-04 09:26 KST
+- 출처 사이트: https://www.specialtimes.co.kr
+- 링크: https://news.google.com/rss/articles/CBMic0FVX3lxTFBSMWFpZFZFNHN5N3luOUhRTmtobVVNRWhSMmc4dVRXUUpyeGZkRjYyM3NxUEtEb3paeUplY2lKdEd2bUZLTktHcmtjOWY4MFZXM21VX3ZpOHc0TUVVekdNTmhrRUEzV2xuSnJBTVBSck9mX00?oc=5
 
-## 7. LH, 내년 64조8000억원 투자…역대 최대 규모로 주택 공급 속도 낸다
-- 분류/지역: 주택공급 / 전국
-- 출처: 시사 앤 뉴스
-- 발행: 2026-12-03 14:42 KST
-- 출처 사이트: https://catn.kr
-- 링크: https://news.google.com/rss/articles/CBMiTEFVX3lxTE15a2ZiWFNmYXU3WU1mb1NkU2ZWcUg5d2dQRHhEQTg0TVM2MVQzc1JaNlBTdDZPVUpQODBvS25DSDRKNDFvZV9JVXZmcWw?oc=5
+## 8. 롯데건설, '서초 롯데캐슬 아트팰리스' 분양…146가구 일반공급
+- 분류/지역: 청약·분양 / 전국
+- 출처: www.ebn.co.kr
+- 발행: 2026-12-04 08:59 KST
+- 출처 사이트: https://www.ebn.co.kr
+- 링크: https://news.google.com/rss/articles/CBMiaEFVX3lxTE8xVl9RQzlobW5MX2RZYzhnZWNvTmlDRFpsa2NWY2d4ZUtUTmRfZGpSVy1pRC1PVkxkeTRKYy1lTmthWGdFd19WeC0wSUhrRFV1eWNIOTQ2YXdOQVFRSEJEd2ZSVTVmZ2F1?oc=5
 
-## 8. LH 경기북부, 구리갈매역세권 단독주택 등 125필지 공급
+## 9. [천살의 부동산 칼럼] 3기 신도시 분양가 '1억 원 거품'의 해부… 서리풀지구 '반값 아파트'가 묵살되는 구조적 이유
+- 분류/지역: 청약·분양 / 전국
+- 출처: 시사매거진
+- 발행: 2026-12-04 15:10 KST
+- 출처 사이트: https://www.sisamagazine.co.kr
+- 링크: https://news.google.com/rss/articles/CBMiYkFVX3lxTFBfekRiU1MxaU9rMlRHbFp4ZGxGaFUxS1k1Z3lOLW0ybjJyOHl2WDNxZnk5ZkVfZTBaVmIzZnpHd1ZfS2tmNnpaVUlEZk9fZUJkdk5Vdkc2RnhuYUZFajF3bThn?oc=5
+
+## 10. 세종 아파트 분양 4년간 1800가구 그쳐…공급 가뭄 장기화
+- 분류/지역: 청약·분양 / 세종
+- 출처: 지피코리아
+- 발행: 2026-12-04 08:40 KST
+- 출처 사이트: https://www.gpkorea.com
+- 링크: https://news.google.com/rss/articles/CBMiakFVX3lxTE1oWGdFQUIyelBOeFpJUjZwVlhkNlM4MXVnczNRakN2azBmQW5Id2poci1oZlJEOG1Rd3BEcndwU05oaEtsSHNMWEw5cFo0bHFjaW9vNWFGcHliWjRzVW1oMWhMMk1FVWNnR3fSAW5BVV95cUxPUS1jOXhaRlpDMklWZk9pNE9NRzQ1RXNKbUZEaDY1QW44Y25tWS04bEZhN1Q1eFlkbGl5N09pN2V6Qy1tTDQ5TnQwbFMtbkJzZFQ2THhFbVJKd3hlWkpHNjB5VndpQW1XeE9hNHZIUQ?oc=5
+
+## 11. 롯데건설, 서초 시세 절반 수준에 신축 아파트 공급…146세대 일반분양
+- 분류/지역: 청약·분양 / 전국
+- 출처: 리드경제
+- 발행: 2026-12-04 08:45 KST
+- 출처 사이트: https://www.leadeconomy.co.kr
+- 링크: https://news.google.com/rss/articles/CBMicEFVX3lxTFBsUEw1SEpWSlFCY2lZc3pRWXdhZnprMEhYY1hxNElsM0MxVzZVcXNnN3VPS0hudUlHN3dIdFVCc1Qydm9mbi00YWFVN0hENGJtNTRsMmRjejJlUHZhNmxQaEYzYVR4QW9Cdm9uenFmS0E?oc=5
+
+## 12. 3기 신도시, 청약 전 꼭 따져볼 것은?
+- 분류/지역: 청약·분양 / 전국
+- 출처: 톱스타뉴스
+- 발행: 2026-12-03 23:01 KST
+- 출처 사이트: https://www.topstarnews.net
+- 링크: https://news.google.com/rss/articles/CBMickFVX3lxTE10bnBuMDBUY0R6NjNBT1FNbDNEdlI1TVBBSlFIYUtfNEdrejRrNWd5Qk45VFliMGJ1WTRJS0R1OWxEZkhGdGlRZS1sUmhYUy0xczBHUzFJRE5BdGFyMHpDZVNNYjB0bDdhQmVjZXUwQ2pvQQ?oc=5
+
+## 13. 경기도, "아파트 전세 매물 1년 새 33% 감소…주택정책, 세입자 주거 안정도 고려해야”
 - 분류/지역: 주택공급 / 경기
-- 출처: 중부일보
-- 발행: 2026-12-03 18:35 KST
-- 출처 사이트: https://www.joongboo.com
-- 링크: https://news.google.com/rss/articles/CBMib0FVX3lxTE15WVFfZmlyUkNGMWI3Y2paWkVDZ2hEQU5xLVROekJaeE92MmJ1Q2xLMDNhTU1pRFk5NTNVbHc4bTEzSTI4LWswOUh2aWFxS2Z3ekdVUGk5OEplTjBySHFrMThNYzlsTkxhRTlfLUNJSQ?oc=5
+- 출처: 이코노뉴스
+- 발행: 2026-12-04 07:09 KST
+- 출처 사이트: https://www.econonews.co.kr
+- 링크: https://news.google.com/rss/articles/CBMib0FVX3lxTE16cHhBUElta2xjQVA2dXV5aWtPMkY1VnRieHkwZk54MVRDYVFycDY0QVRRMkg0azVfTGZqSDNrVGx2ME5KN0U3MnhVNjFTWHRHc2JZVUMxUW5JSzNtRm5fY0F6VFlYbVZTVVFZUGd0bw?oc=5
 
-## 9. LH 2027년 64조8000억원 역대 최대 투자…공공매입임대 확대에도 주택공급 실효성 주목
-- 분류/지역: 주택공급 / 전국
-- 출처: 얼리어답터뉴스
-- 발행: 2026-12-03 10:46 KST
-- 출처 사이트: https://www.eanews.kr
-- 링크: https://news.google.com/rss/articles/CBMiSkFVX3lxTE9pLWxaQW1VYi1XeVlabUdRYjhhVjJtdGc1WVFQd3V4Yi1UU0pDQWI4bDJmQi1lRlBQUTJ5U19NVUNJNFh2WGhnY2VB?oc=5
+## 14. 고양신사선 신설·2호선 김포 연장···서울시 건의 철도사업 국가철도망 반영
+- 분류/지역: 교통·SOC / 서울
+- 출처: 경향신문
+- 발행: 2026-12-04 15:06 KST
+- 출처 사이트: https://www.khan.co.kr
+- 링크: https://news.google.com/rss/articles/CBMiX0FVX3lxTE96VE8wY3dSWTZuM09tWW96bFJJZnd3TkMyanVLNzZUc1EyUURSX2NZM1REblFXLW93b252aFhtNHBJZXNEX1VBQ2RLUG9Pd2RWbkJmUHdzTzFaaEZOb1ow0gFfQVVfeXFMT3pUTzBjd1JZNm4zT21Zb3psUklmd3dOQzJqdUs3NlRzUTJRRFJfY1kzVERuUVctb3dvbnZoWG00cEllc0RfVUFDZEtQb093ZFZuQmZQd3NPMVpoRk5vWjA?oc=5
 
-## 10. LH, 구리갈매역세권 토지 125필지 공급…5년 무이자·18개월 거치
-- 분류/지역: 주택공급 / 경기
+## 15. 민주당 경기도당 “GTX D·E·F, 남부광역철도 환영…개통까지 책임질 것”
+- 분류/지역: 교통·SOC / 경기
 - 출처: 경기일보
-- 발행: 2026-12-03 11:49 KST
+- 발행: 2026-12-04 14:31 KST
 - 출처 사이트: https://www.kyeonggi.com
-- 링크: https://news.google.com/rss/articles/CBMiW0FVX3lxTE1OS0NkM1VkWXgwTDluRnNRV29hUzN5ZElfOTdCVWJ5M3JhZnBkYXdkSDNjblJNNElvaGdMTElIa2RCNkRsTUxyTGNuTTE2ZWZkc3dtelQyODFlMUE?oc=5
+- 링크: https://news.google.com/rss/articles/CBMiW0FVX3lxTE50NVdicGVWUjF1dENaQ08zWVlKQndZYmtlejhUVGxsOXhPbUNOaVZ4S3djS0JhSUtpUDYzUFRmcnNfd0lnM3pxM0hzc0FIV2xGVC1iMHEzMTJKaXc?oc=5
 
-## 11. LH, 주택공급 위해 내년 64.8조 투자 추진…역대 최대 규모
-- 분류/지역: 주택공급 / 전국
-- 출처: 월요신문
-- 발행: 2026-12-03 10:04 KST
-- 출처 사이트: https://www.wolyo.co.kr
-- 링크: https://news.google.com/rss/articles/CBMiakFVX3lxTE1zWElIb0huOFgwWFM0Q2paMXRQQ2tYakllYjlJNnhkZUdyU3lDUGJWc3VyYkZUWjh6V1k2OWZFcllZVGxSWE9BS3RlSzNHb3dTS0RUWWlIMjFPeHZtN2cyUmtOTGRJX3hBM0E?oc=5
+## 16. 안성시, ‘철도 없는 경기도 유일 도시’ 벗어날까…예타 탈락 평택~부발선 국가철도망 재반영
+- 분류/지역: 교통·SOC / 경기
+- 출처: 경기타임스 e
+- 발행: 2026-12-04 14:18 KST
+- 출처 사이트: https://www.ggtimes.co.kr
+- 링크: https://news.google.com/rss/articles/CBMibEFVX3lxTE5MeTVkY3l5UnZGT2RmVW9WUDBxSjdvRXZtc1ZTbjhBVUo1bDFkTmQ2Y3g2QXhoWFdpSVJDZVVNX0I5OEduMnhlY2cyYk44OUltUW1xaWVQWUNhekJ3YUdYbGh6bnFwamtlQ2NsUA?oc=5
 
-## 12. LH, 구리 갈매역세권 125필지 선착순 공급…5년 무이자 분납·토지리턴제 적용
-- 분류/지역: 주택공급 / 전국
-- 출처: 한국건설경제뉴스
-- 발행: 2026-12-03 15:03 KST
-- 출처 사이트: https://k-buildnews.com
-- 링크: https://news.google.com/rss/articles/CBMiX0FVX3lxTE9WbXVlV2dGeWpDcmVtN2RaVTNadlFkZ1pRdjBFbGJPV0dNTmlYUW5OYUpNWEVkOHFmUzM4NW9EZmhKUUdCRWg3eTRMelJNbDVmdEpMT1NoX0xOMzlaS3hj0gFuQVVfeXFMTTlJQVZsZ1JLbkRlbkRhaUUwTUx6NXE0MUFhZkFxb3lud00zQ3h3QW50U2ZtRkQyNVczNWhrQXozSXluX2dwNkR2R2RFcnRQeURFSnZZTF9LaVdoTFptWW1oWS1UVnBoSDIxWlVxUkE?oc=5
-
-## 13. 고찬양 서울시의원, 도시철도 개통 지연에 예산 낭비까지, 재정관리 강화해야
-- 분류/지역: 교통·SOC / 서울
-- 출처: 이뉴스투데이
-- 발행: 2026-12-03 09:35 KST
-- 출처 사이트: http://www.enewstoday.co.kr
-- 링크: https://news.google.com/rss/articles/CBMidEFVX3lxTFBtOXRDWHdhdS13ejBLdzN6WmV5a01rRlJTVmk2ZERTaThZZVBoMEhTcFlUYTlSWlBIRllLVVNkQVI5ZFJTQUR6cUZreVhPSzdMWXRSZlBPck9iWkJKRVFCLVoxeDJKUTlINm5xMFZjb2Z3OFhx0gF0QVVfeXFMUG05dENYd2F1LXd6MEt3M3paZXlrTWtGUlNWaTZkRFNpOFllUGgwSFNwWVRhOVJaUEhGWUtVU2RBUjlkUlNBRHpxRmt5WE9LN0xZdFJmUE9yT2JaQkpFUUItWjF4MkpROUg2bnEwVmNvZnc4WHE?oc=5
-
-## 14. 인천시, 서울도시철도 7호선 청라국제도시 연장사업 지연 대책 집중 논의
-- 분류/지역: 교통·SOC / 서울
-- 출처: 경기도민일보 미디어
-- 발행: 2026-12-03 17:12 KST
-- 출처 사이트: https://www.kgdm.co.kr
-- 링크: https://news.google.com/rss/articles/CBMiakFVX3lxTE02OXRvSWhMTVVOemd5U3FEQTJUbXcwTXIyWDZVNnFGS0ItSlFQbER3dUoweWlEZERiYmtTc3g2U2J5SnNRVFhjZmhvT2dQOW1UOWpqVlJOOFlPTVpCZ3h4NmZ3SHNwSTJSN0E?oc=5
-
-## 15. 2035년까지 'GTX D·E·F' 신설 본격화…제5차 국가철도망 계획에 총 103조 6000억 원 투입
+## 17. GTX D·E·F 추진…3기 신도시 철도망 대폭 확충
 - 분류/지역: 교통·SOC / 전국
-- 출처: 와이드경제
-- 발행: 2026-12-03 16:50 KST
-- 출처 사이트: https://www.widedaily.com
-- 링크: https://news.google.com/rss/articles/CBMibEFVX3lxTE1qenVrZ0xabjBwSWtJMm81UlJkMUJON09zN0xBdXJaYi1Yd1h0MUhqSGpWUXdlOTRkVnVWNHJOb2lXYkhSdVdoWlMtMzVrQVBWbEgyd0NONk52QzVvQm44NnlleU9uSUJRQTZXdA?oc=5
+- 출처: شبكة تواصل الإخبارية
+- 발행: 2026-12-03 21:56 KST
+- 출처 사이트: https://twaslnews1.twaslnews.com
+- 링크: https://news.google.com/rss/articles/CBMiU0FVX3lxTE1ValVMeWh2Q2dFRW5kMlNta2FMbFNCNVU2cDBNTHViRldULXRUMXh0ajlha2FhMDU2cFVMeVdPZWdfdTZITU1pendVODA1VU1wLTFn?oc=5
 
-## 16. 김교흥 국회의원, GTX-D·E노선 제5차 국가철도망구축계획 반영 성공
+## 18. [이슈체크] GTX-D·E·F에 21.6조원…3기 신도시 교통지형 바뀌나
 - 분류/지역: 교통·SOC / 전국
-- 출처: 뉴뉴스
-- 발행: 2026-12-03 17:33 KST
-- 출처 사이트: https://www.nnewss.com
-- 링크: https://news.google.com/rss/articles/CBMiZkFVX3lxTE1sZFYxY0Q0cEFrWUtRZ1k2VjZNR3VrYm10c1B1S2JiNmtwNXR0bDdOU1ZfaTQ1QmZQbHFEZXBqaXhaazJhZlJWamZjZk1LcGZjeHcyV1RvX3hsenJLRjBzbzJINTBkQQ?oc=5
+- 출처: 조세금융신문
+- 발행: 2026-12-04 15:37 KST
+- 출처 사이트: https://www.tfmedia.co.kr
+- 링크: https://news.google.com/rss/articles/CBMiY0FVX3lxTE5UYUx2aHdkQjJoNmwwRi0xd3VxMkNnei04RDdsUGYwUUhRNDRidld4X3dSdjJwX2RhOU85SEpWaUJpQzBKMUYxT0R3ekRLV0hwYmRNNGs1Vng0dTE5UEhCODZkdw?oc=5
 
-## 17. 최원용 시장, 평택지제역세권 GTX·우회도로 요구
-- 분류/지역: 교통·SOC / 서울
-- 출처: 서울경제TV
-- 발행: 2026-12-03 12:43 KST
-- 출처 사이트: https://www.sentv.co.kr
-- 링크: https://news.google.com/rss/articles/CBMiZEFVX3lxTE9pSFl1by13WkVBLW9MUEtsN293bjdQNEtUYmIxaXkxa0dPT2VmRVFyakVIc2paNjA3RDVpbWhZQXg4MW9IUlhSRVlPcG9qQS1MTU1iSGViQlBvYWZ1S0M5SzBEdWM?oc=5
-
-## 18. [아유경제_부동산] 방배13구역 재건축ㆍ수색8구역 재개발, 서울시 중재로 공사비 갈등 해소… 연내 착공 추진
-- 분류/지역: 재개발·재건축 / 서울
-- 출처: 아유경제
-- 발행: 2026-12-03 15:25 KST
-- 출처 사이트: https://www.areyou.co.kr
-- 링크: https://news.google.com/rss/articles/CBMia0FVX3lxTE41RUlZT1lhZnFRTkJBb2lKeGFtOU9jdFVsemUyWHNWTXdRN0NuUmN1MHdIWG5fUHM4Q0VoMUxlR2N1MTVTbWZMeXI5YWx0VG1UV0VNNXR0XzN4OGNoVVB5OHhGQmt0X0VRcGYw?oc=5
-
-## 19. 신촌 재개발, 임대 지우고 분양 늘린다… 서울시 규제 완화에 152가구→35가구
-- 분류/지역: 재개발·재건축 / 서울
-- 출처: Chosunbiz
-- 발행: 2026-12-03 08:31 KST
-- 출처 사이트: https://biz.chosun.com
-- 링크: https://news.google.com/rss/articles/CBMimAFBVV95cUxOTm9RWF91TVVycDM0cXA2SjR5akRtOXhuS1VEMGNwVmZHcXM5SEROTWRrVkx5YjZ0WUVYdkNXZ2dsbEx6a3JIdzhmZVJoYU1nVmFmRnUzYnhOa2tNNkFVLWRsOHVkbkUzcUJMa2dScXhtdEwwUE9LdTRZNlFEQUxHbkxyRjJoZ0xZSlpZNXNuLVVXMTFyLUpqNtIBrAFBVV95cUxPOXYwSUdyQjlvbEpPMWxlMzU1aGZ0VURTNThLUXd5dWNneEszeGVraG1UN0UxMXR6SzBFUHRqaFhsV3FWWEVXa3MxdGN2VS04eGJGUzlmeFh3U0U5MjNEOVU3Z1VaSVQza25rejhLZ0FmWEdTY2ZMNUZtQWRBdGdiOEVlZ1BTRkl1R0FUcTdZVUcxbndfRV9CTDRoXzJ4NTd1bzA5UkdLZUwtemhL?oc=5
-
-## 20. 재건축 조합설립인가 단 3일…서울시 정비사업 속도전
-- 분류/지역: 재개발·재건축 / 서울
-- 출처: 매일일보
-- 발행: 2026-12-03 11:06 KST
-- 출처 사이트: https://www.m-i.kr
-- 링크: https://news.google.com/rss/articles/CBMiZEFVX3lxTE5pc05MMGotOW14QzlpbEF0SERGMlZ0QVp5MGhoUy03b1kwQ3J3SGJvUklSMVptcE5PemJFWURrUlIwejN5M0FoRkNMY0xGN0hjWGV6c0p5dlpTSjNrNFZBNzROZ0g?oc=5
-
-## 21. 서울시 '공사비 닥터' 통했다…정비사업 2곳 공사비 갈등 봉합
-- 분류/지역: 재개발·재건축 / 서울
-- 출처: 아이뉴스24
-- 발행: 2026-12-03 16:04 KST
-- 출처 사이트: http://www.inews24.com
-- 링크: https://news.google.com/rss/articles/CBMiS0FVX3lxTE12N2RLZnlMTE9Mdl9TMm5fek1HN2tFMWhYMHRNbEpGYkNVSTZYbHQxTWs2LTdHQzE1N0RMQzhoQ3g1SGRGVU1vR3NRQQ?oc=5
-
-## 22. ‘공사비 닥터’ 나선 서울시, 정비사업 두 곳 합의 : 부동산
-- 분류/지역: 재개발·재건축 / 서울
+## 19. GTX D·E·F 추진…3기 신도시 철도망 대폭 확충 : 부동산
+- 분류/지역: 교통·SOC / 전국
 - 출처: 재경일보
-- 발행: 2026-12-03 11:23 KST
+- 발행: 2026-12-03 21:52 KST
 - 출처 사이트: https://news.jkn.co.kr
-- 링크: https://news.google.com/rss/articles/CBMiS0FVX3lxTE9SdGFVV1lZNjMySUpBZGJUYTJwSzB4VDI3MkZrVWtrT0w1dThxVVRLbWVielNCRWpSSVBZd2hNZnhuUHdZdHJRQW5yVQ?oc=5
+- 링크: https://news.google.com/rss/articles/CBMiS0FVX3lxTFAzaEt5bHBrdmxTZU52cUJHWDBIVlFSUDFiUTFqelV4Vms4N044LVU5U09kNHkwdDJJVUNmNzVOdXVERG92dXFTNE5ZSQ?oc=5
 
-## 23. 서울시, 정비사업 속도전…송파구 최우수·강남·노원구 우수 선정
-- 분류/지역: 재개발·재건축 / 서울
-- 출처: 보건환경신문
-- 발행: 2026-12-03 08:09 KST
-- 출처 사이트: https://www.kimin071.kr
-- 링크: https://news.google.com/rss/articles/CBMia0FVX3lxTE94c0xvbDJrVlRwekFHV1V4TXlaQ0hlaTVMZUptQjhJTmUtclBXRnNXYVZ4aUE3UXFpdEVLX2xDOWk5UnFvY3BQYTlOQmdlaW9tMmZWMnRJd3FtYVkzbXZhbDEtSlRWN2tLSGlz0gFuQVVfeXFMTjBGU0RPcXZ4TTZVdWVRSnNHYkNsaUVlQzFLQndQRWZ2SGRCb2FHaU5qYXZlR1NoeVJaVDVQaTdabjE5eEJQbkd2a1BrWUxBUml3VGNRUmxISUJWR281UzQwel9QbzJKZ0hiZnBXMkE?oc=5
+## 20. 박수현 “충청 역사상 최대 기회”…예타·GTX-C·남부권 소외는 ‘숙제’로
+- 분류/지역: 교통·SOC / 전국
+- 출처: 뉴스홈(newshome)
+- 발행: 2026-12-04 14:41 KST
+- 출처 사이트: https://www.news-home.co.kr
+- 링크: https://news.google.com/rss/articles/CBMibkFVX3lxTFB6U3phNGRVNWVJempwOTB4U0trQUYxRzJZTV9aSXBrSndrTEhWRm4xVkd4cUhGWWl3WnhYWk42clB2b1l6SXBVRVFXUERBNjdhNGRGczFEUHd0NGlMY185bkgtR3pFVlg4R19ya1VR?oc=5
 
-## 24. 조합설립인가 신청 사흘 만에 처리… 서울시, 정비사업 앞당긴 자치구·조합 첫 선정
-- 분류/지역: 재개발·재건축 / 서울
-- 출처: Chosunbiz
-- 발행: 2026-12-03 08:21 KST
-- 출처 사이트: https://biz.chosun.com
-- 링크: https://news.google.com/rss/articles/CBMimAFBVV95cUxOSXBuOWUyX3JPWnJpVDRucVo3c2ZybVlpV2hSQk5YOWI1VUNfSFd5dlZKUnVocm1oYWE2czNvLVlhTzdrcEt1d1pZQjdKLXR4WTBzaEswSlFYbk1sd0tzcFBCVnVTbURSbl92MzRrQjEtX2tQM1lHSTBjSHhKUTdLSk81T1lYSGN4RzZ0X3RfNndhbkY3N05aZ9IBrAFBVV95cUxQb3J0ZW1GRFVJbF8tYVZMMFliWllFbUlsUVBKZXJ3STZVR0VkZDI2YVFMM1IyZlFqb0NjUDgtdDVFUTAwWl92ak5JUTQxajVtUDlxZXRDNHpPVjNrSjJFeXdZTjlqUlIxTmx0aUx2Q2oxcVBObk5fdDRsVW53V2ZQTDJXRnlkNlMwN1Y0Nld1RWlKQlZsbUYtV1BQclVFT3NpTjJYQnVmWXhTQ3d4?oc=5
+## 21. 수도권 집은 늘어나는데 교통은?…정부, GTX-D·E·F 등 철도망 확충 추진
+- 분류/지역: 교통·SOC / 전국
+- 출처: 한국NGO신문
+- 발행: 2026-12-04 10:33 KST
+- 출처 사이트: https://www.ngonews.kr
+- 링크: https://news.google.com/rss/articles/CBMiaEFVX3lxTE05Mkh6Y0V4QVVJQlV1cXNEb2NscWt5RnZjRzQxYWVVSU96MzE1dU16RkxjNlJlUTdXX0p4NUx0WDhIV2RHRnZVVzZzb09YSEVzMWNXRTllU3p3SklzREkzWDRpc3hvWVI5?oc=5
 
-## 25. 조합설립인가 사흘 만에…서울시, 정비사업 속도 높인 자치구·조합 첫 선정
-- 분류/지역: 재개발·재건축 / 서울
-- 출처: 유스연합
-- 발행: 2026-12-03 09:57 KST
-- 출처 사이트: https://www.youthassembly.kr
-- 링크: https://news.google.com/rss/articles/CBMiU0FVX3lxTE5vblVUYlEtLUtLRTBYNTV0TXVoaEEtUl9HU3hyRmpSV2NGVWdxVjdLVmxKZl95UkdFa0FYTFphMVQ0WUpxSkcwMU9EYmRJLVBIcGNN?oc=5
+## 22. 배준영 의원, GTX-D·E 이어 KTX 인천공항 연장까지 국가철도망 계획안 반영…영종 교통 대전환 기대
+- 분류/지역: 교통·SOC / 인천
+- 출처: 영종뉴스
+- 발행: 2026-12-04 19:00 KST
+- 출처 사이트: http://www.yeongjong.co.kr
+- 링크: https://news.google.com/rss/articles/CBMibEFVX3lxTE9CODZSV0tWNV9YU3lFaU1YLXNjQldrOWRURloyVXpNWUIxYk9qUmtXMGFwb21MQ0puZGo5aWhUel80eGNHRHhBNUFKaE1ZZFZWTUYxVTk0TEFEdTBOazBrMm02S2JuQWZ0SlczUw?oc=5
 
-## 26. 서울시, 첫 정비사업 자치구 종합평가… 송파구 '최우수'
-- 분류/지역: 재개발·재건축 / 서울
-- 출처: 머니투데이
-- 발행: 2026-12-03 08:17 KST
-- 출처 사이트: https://www.mt.co.kr
-- 링크: https://news.google.com/rss/articles/CBMib0FVX3lxTFBGZERQNFd0VzdhY3R2Ni1weUxNdmlHS2oxVVV1M1h5czl4Y0h5eGJraUcydXNNZzlvXzBMOWlIMXlDZVJZdmN4TWNwVWs4Mnh1T1BkdnBqZUVhOEF1QU5UTmFRRFRwblA1QVd4U1FyRdIBb0FVX3lxTFBGZERQNFd0VzdhY3R2Ni1weUxNdmlHS2oxVVV1M1h5czl4Y0h5eGJraUcydXNNZzlvXzBMOWlIMXlDZVJZdmN4TWNwVWs4Mnh1T1BkdnBqZUVhOEF1QU5UTmFRRFRwblA1QVd4U1FyRQ?oc=5
+## 23. 여주시, GTX-D 노선 국가철도망 계획 반영.. ‘수도권 교통망’ 기대
+- 분류/지역: 교통·SOC / 전국
+- 출처: 스포츠동아
+- 발행: 2026-12-04 19:18 KST
+- 출처 사이트: https://sports.donga.com
+- 링크: https://news.google.com/rss/articles/CBMickFVX3lxTE9Hc01JV3RzVGdKanc5RWU3b09UUGVleTQ1UTlHcmRBdHZCZGpOWEk3bzB0UTZIeXNmNGF5THA2UEFFcS0zNWFPUU1VeGgzSERXUUFDcXFuZlpUMXVkcjhRWm9pbmJPaGlyM083YkUyNzlwUQ?oc=5
 
-## 27. 조합설립인가 3일·조합설립 4개월 만에… 서울시, 정비사업 앞당긴 자치구·조합 첫 선정
+## 24. 서울시, 서초·구로 정비사업 3곳 통합심의 통과…1101가구 공급 추진
 - 분류/지역: 재개발·재건축 / 서울
-- 출처: 서프라이즈뉴스
-- 발행: 2026-12-03 13:07 KST
-- 출처 사이트: https://www.surprisenews.kr
-- 링크: https://news.google.com/rss/articles/CBMib0FVX3lxTE03VzkyMGoyc1p5NDA1OENaZzhpYnc0RXVaWGhCSnBWazgxT0phREtLYVVkd2YybnIwdndwRGg5QTFyUDh1Mi1oOVNia29DNlFpdDBSMU5FTkhzUFJsenhKTV93QXRXcmppZk5HTnVtNA?oc=5
+- 출처: 경인방송 뉴스
+- 발행: 2026-12-04 10:20 KST
+- 출처 사이트: https://news.ifm.kr
+- 링크: https://news.google.com/rss/articles/CBMiZEFVX3lxTE1aV2dTb1o1MjgtQTJRNE9jTzV4WElCaWZJbVc4TnMxUjVkdDc1ZUZSWmR1RnhMZjY0U3pSSlhaUnhBREFTQXNTd1FFRkZjS3BJd19SQzdtQWxycDZ6SU5zdXZDWHbSAWhBVV95cUxPUHZwTS1kTWVhUHNWRHFSZGRNRndpeUE3cjVUMnU3aEozME91VnhOZDg3dFlFVURYSHpoOERtVzl6Rlg0WHJEcGF3UkFIUVBybWZYellHTFFfWURxcVZoWFhwTER2dGNiWQ?oc=5
 
-## 28. 양천구, 서울시 정비사업 평가 장려상 수상
-- 분류/지역: 재개발·재건축 / 서울
-- 출처: LG헬로비전
-- 발행: 2026-12-03 10:37 KST
-- 출처 사이트: http://news.lghellovision.net
-- 링크: https://news.google.com/rss/articles/CBMickFVX3lxTE5nNDY1alU4cjlxQzdYSHdiNlhiVXZobU1tdnZiS21HamxXRjdkT2tvRl9pd0R3dXA5aEZVNUhlZ1dfNE9wRkxrVVFYWFktUWdEVmVmRzR1YnJuclU2dFZ0VDh0WDg4UnJ1Sm5iMTFXMkxyQdIBdkFVX3lxTE8tU1RhOVlGZHJxbDVNT25QNVRjVmduaU9sWEltYmNkU1Z6T3ZlVEZOYVNILTlyclUtVXFyYjZBelpzWDliLW93QXd6U2wyOVoySUFGSTY0R25RZUcydlc1THhBQk5oekdzTlZCb2dpQ1VvOURXMlE?oc=5
+## 25. [아유경제_재개발] 효창공원앞역 인근 도심공공주택복합사업, 이달 주민대표회의 승인… 공동주택 2348가구 공급
+- 분류/지역: 재개발·재건축 / 전국
+- 출처: 아유경제
+- 발행: 2026-12-04 13:50 KST
+- 출처 사이트: http://www.areyou.co.kr
+- 링크: https://news.google.com/rss/articles/CBMiakFVX3lxTFBpUUhFYkJmeVNQZ0Z3RTBjTll4Qk5BN2RDaFR4dEdkeDhEQTZyUnlrMXpzTGdPOWRSSHpZS3h4aExFeWI2aTdlTmUzYWJBQkRvM2J1QXNrOThqQ2JfaVJNb0hUbzVTR3VldWc?oc=5
 
-## 29. 조합설립인가를 3일 만에…서울시, 정비사업 우수 자치구 선정
-- 분류/지역: 재개발·재건축 / 서울
-- 출처: 이데일리
-- 발행: 2026-12-03 07:38 KST
-- 출처 사이트: https://www.edaily.co.kr
-- 링크: https://news.google.com/rss/articles/CBMigAFBVV95cUxNMkxTc1dsZS1NVGNpVFFrdXZOQ0FZems5NnVweTJNeGNMN0l3NDI2U0hMMExuQlZJd2tjZDEwNHdlRF9YcjMzWUhZRlRUUlNZS3NZNU5IYV9kdE1TbktVTmtXYVVjUFg4YmRzV0hWSVo5TFdHQnhZVVMzeXRfQWQtZQ?oc=5
+## 26. 정비사업 속도전 송파·강남·노원 두각 #딜라이브뉴스 #shorts
+- 분류/지역: 재개발·재건축 / 전국
+- 출처: 딜라이브뉴스
+- 발행: 2026-12-04 11:34 KST
+- 출처 사이트: https://news.dlive.kr
+- 링크: https://news.google.com/rss/articles/CBMiZkFVX3lxTE9FMVRCM2FXZG83cTZmWjNCTG4zTllIZ3d3akVSckVwMFU0V3FSS3g4TExmS29SSko4UzdyNVRmbUFBWGFqY0JpN193T2ZWZjNiTEFhNDVFWTRZQXZnOVA5ZFpBd2lJdw?oc=5
 
-## 30. 서울시 정비사업 평가 최우수상은 ‘112일 기록’ 송파구…최우수 사업장은?
-- 분류/지역: 재개발·재건축 / 서울
-- 출처: 서울경제
-- 발행: 2026-12-03 10:57 KST
-- 출처 사이트: https://www.sedaily.com
-- 링크: https://news.google.com/rss/articles/CBMiUkFVX3lxTFBRNjR6VFpGM0dkVy1LdVM4UFBYNEh6YlJwNWdfWTFoeUdCcHVpOV8xUUdlNW5CeU5tVVo2eHFkSFhQcDV6NUhxS21SV3pVa2lvc3fSAVNBVV95cUxQSWVaRlFub0RuQU9UMVRENDNxQmRhS0k2V0w3WTZJdXdxYmM4VWxJSERTX2x6a3JWUkRaTjFPQmNnUnZjX1RZTUFlSjg3SjJVMzhjTQ?oc=5
+## 27. 서한, 1642억8379만원 규모 성당우방아파트 재건축정비사업 계약 체결
+- 분류/지역: 재개발·재건축 / 전국
+- 출처: 디지털투데이
+- 발행: 2026-12-04 17:11 KST
+- 출처 사이트: https://www.digitaltoday.co.kr
+- 링크: https://news.google.com/rss/articles/CBMie0FVX3lxTE5qdzBRY2tQUTBienlETWoxVFYxYnA1dE1UY0U5WU1LNl9oWmIwbHl5LWN4amp1azlfRVotWTM2NmpibEQ5NlQzeDA0STBzTWFBWGdFQVh1YS1EVDRCa2xYOWctNE1XRHNuYjVZVXhuUThUMjVwUlFmTkNiNA?oc=5
+
+## 28. 현대건설, 5.5조 압구정3구역 재건축 계약…단일 정비사업 역대 최대
+- 분류/지역: 재개발·재건축 / 전국
+- 출처: 서플 뉴스
+- 발행: 2026-12-04 15:20 KST
+- 출처 사이트: https://supple.kr
+- 링크: https://news.google.com/rss/articles/CBMiXEFVX3lxTE9TZFNUa0N5YWxqaUk0Mzhpb0lFVkZOSXZXUEp3S0h3bV9VU0ZLT3hySFVvalR0MFNIWGxVWTRqVUVBc09vc3FORGdzenJ4NU1CeW5hbHZ6TDhpNDlK?oc=5
+
+## 29. 서한, 1642억원 규모 성당우방아파트 재건축정비사업 계약
+- 분류/지역: 재개발·재건축 / 전국
+- 출처: 데이터투자
+- 발행: 2026-12-04 16:30 KST
+- 출처 사이트: https://www.datatooza.com
+- 링크: https://news.google.com/rss/articles/CBMic0FVX3lxTE95RTVvWld5a1V6aUJyak1KQUVCXzlkMjZOdC1aQi1NMTZHRmNZcHpIRVZaYWQzdFRUV1dHWEFuZVp5eFlZU2p0MzRpUERLQjBqYV96a3V0MGJXY0hFdTN2NzI0TzdvMjVmWHlwR19LVHlQU2M?oc=5
+
+## 30. [아유경제_재건축] 삼호가든5차 재건축, 지상 최고 35층 공동주택 316가구 공급 계획
+- 분류/지역: 재개발·재건축 / 전국
+- 출처: 아유경제
+- 발행: 2026-12-04 15:18 KST
+- 출처 사이트: https://www.areyou.co.kr
+- 링크: https://news.google.com/rss/articles/CBMia0FVX3lxTE9tSURya01aZkVyR3RqaElVWWdHUElhNTZEU3VFX1pQZFd0SEJfQ3MzQWtTNDdHZ3VCOUw1TFBUSG5iZDVRbDRmTTA0Q2JqZ2JoS1BNNGdmdWVpVGpRT0RodGxRTF9XSmhqakVj?oc=5
 
