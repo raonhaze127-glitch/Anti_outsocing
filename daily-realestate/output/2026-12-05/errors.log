@@ -1,0 +1,3 @@
+﻿[2026-12-05T03:46:34] "지하철" "연장" :: The remote server returned an error: (429) Too Many Requests.
+[2026-12-05T03:46:34] "도시철도" "신설" OR "연장" :: The remote server returned an error: (429) Too Many Requests.
+[2026-12-05T03:46:34] "GTX" "노선" OR "착공" OR "개통" :: The remote server returned an error: (429) Too Many Requests.
