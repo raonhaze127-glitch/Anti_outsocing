@@ -1,0 +1,17 @@
+﻿{
+    "checkedAt":  "2026-12-21T01:30:21.6451285+00:00",
+    "date":  "2026-12-21",
+    "state":  "valid",
+    "candidates":  30,
+    "minCandidates":  30,
+    "blockedSourceHits":  [
+
+                          ],
+    "excludedKeywordHits":  [
+
+                            ],
+    "missingSourceUrl":  [
+
+                         ],
+    "strict":  false
+}
